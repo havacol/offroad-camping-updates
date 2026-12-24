@@ -1,0 +1,23 @@
+# Change log
+
+## Version 1.3 (2026-12-24)
+
+- A compass across the top shows where nearby animals are, what they are and how far away.
+- Animals are calmer. You can get noticeably closer before they run, and they settle down sooner. They still bolt if you rush them.
+- The tutorial only mentions an animal when you can really see one, and an arrow points to it. You can take the picture from your seat.
+- This change log, on the title screen under What's new.
+
+## Version 1.2 (2026-12-24)
+
+- Way more branches to gather: under every tree, near the woods and along the water. They're bigger too.
+- A new tutorial that gives one step at a time, with the exact key and an arrow on the thing to use.
+- The map has a button that guides you to a good first camp.
+- Turn the tutorial on or off in the pause menu.
+
+## Version 1.1 (2026-12-24)
+
+- The game updates itself from the title screen, and downloads only what changed.
+
+## Version 1.0 (2026-12-24)
+
+- The first full version: three vehicles, camping, twelve animals to photograph, a shop and three modes.

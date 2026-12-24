@@ -9,3 +9,5 @@ An offroad camping game for Mac. Pack your vehicle, drive to a place you like, s
 Unzip it and open Offroad Camping. If your Mac blocks it the first time, go to System Settings > Privacy & Security and click Open Anyway.
 
 You only need to download it once. The game looks here for updates when it starts, and downloads just what changed.
+
+See the [change log](CHANGELOG.md) for what is new.
