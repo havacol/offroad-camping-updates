@@ -1,9 +1,9 @@
 {
- "version": "1.3",
- "build": 4,
+ "version": "1.4",
+ "build": 5,
  "base": 1,
- "file": "update_4.pck",
- "size": 140588,
- "sha256": "1a0b1894c480c353caeb703fe33c4c5a13c0683cdb9a59627578f1a2ec58024d",
- "news": "A compass that shows nearby animals, calmer animals, a fixed tutorial and a change log"
+ "file": "update_5.pck",
+ "size": 168820,
+ "sha256": "5164828812d2b0c31a07215773e21270ade6412f1d9fca5798b4864d86a6f408",
+ "news": "Sleep whenever you want and choose when to wake up. Days go by a bit faster."
 }

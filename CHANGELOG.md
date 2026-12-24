@@ -1,5 +1,11 @@
 # Change log
 
+## Version 1.4 (2026-12-24)
+
+- Sleep whenever you want, and choose when to wake up. The screen shows which animals are out at that time.
+- Time goes by a bit faster: a full day now takes 30 minutes instead of 40. You still get as long to take food off before it burns, and fires last as long as before.
+- In Survival, a short nap only gives back part of your rest. Seven hours fills it up.
+
 ## Version 1.3 (2026-12-24)
 
 - A compass across the top shows where nearby animals are, what they are and how far away.
