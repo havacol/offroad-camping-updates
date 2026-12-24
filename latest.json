@@ -1,9 +1,9 @@
 {
- "version": "1.5",
- "build": 6,
+ "version": "1.6",
+ "build": 7,
  "base": 1,
- "file": "update_6.pck",
- "size": 213800,
- "sha256": "3fe18cdd588a3b459dfe4e4321153fa3f332b21d27235c2b3f4b7a2531ab1155",
- "news": "Photo jobs: bring home the pictures people ask for and get paid extra."
+ "file": "update_7.pck",
+ "size": 2215600,
+ "sha256": "e4dab32ecb03a45d01dcf04c722bf408553f5908d67224a21283af59bbf49036",
+ "news": "Characters: dress up your camper, see yourself from behind, and meet people who know where the animals are."
 }

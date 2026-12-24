@@ -1,5 +1,11 @@
 # Change log
 
+## Version 1.6 (2026-12-24)
+
+- Characters! You have a camper now. Choose their build, hair, hat, jacket and more in the pause menu, under Your camper.
+- Press C on foot to see yourself from behind. You can also see your camper at the wheel, and your hands when you drive from the cab.
+- Meet the shopkeeper in the garage, the attendant at the Outpost and the ranger at the Fire Lookout. Ask them where to find animals.
+
 ## Version 1.5 (2026-12-24)
 
 - Photo jobs: people ask for pictures like an elk at dawn near Heron Lake, and pay extra when you bring one home.
