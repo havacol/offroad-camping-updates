@@ -1,9 +1,9 @@
 {
- "version": "1.4",
- "build": 5,
+ "version": "1.5",
+ "build": 6,
  "base": 1,
- "file": "update_5.pck",
- "size": 168820,
- "sha256": "5164828812d2b0c31a07215773e21270ade6412f1d9fca5798b4864d86a6f408",
- "news": "Sleep whenever you want and choose when to wake up. Days go by a bit faster."
+ "file": "update_6.pck",
+ "size": 213800,
+ "sha256": "3fe18cdd588a3b459dfe4e4321153fa3f332b21d27235c2b3f4b7a2531ab1155",
+ "news": "Photo jobs: bring home the pictures people ask for and get paid extra."
 }

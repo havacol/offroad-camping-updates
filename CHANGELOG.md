@@ -1,5 +1,11 @@
 # Change log
 
+## Version 1.5 (2026-12-24)
+
+- Photo jobs: people ask for pictures like an elk at dawn near Heron Lake, and pay extra when you bring one home.
+- Three jobs are always up at the garage counter. Swap any you don't fancy. You can read them on the map too.
+- A star on the compass marks an animal that would do a job right now.
+
 ## Version 1.4 (2026-12-24)
 
 - Sleep whenever you want, and choose when to wake up. The screen shows which animals are out at that time.
