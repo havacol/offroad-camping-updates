@@ -1,9 +1,9 @@
 {
- "version": "1.6",
- "build": 7,
+ "version": "1.7",
+ "build": 8,
  "base": 1,
- "file": "update_7.pck",
- "size": 2215600,
- "sha256": "e4dab32ecb03a45d01dcf04c722bf408553f5908d67224a21283af59bbf49036",
- "news": "Characters: dress up your camper, see yourself from behind, and meet people who know where the animals are."
+ "file": "update_8.pck",
+ "size": 6932872,
+ "sha256": "d676e67a9334d336dc034931daf3357789a6e20727cf215e497bfbdbcb28f3bb",
+ "news": "Rig building: paint your vehicle, sleep in a rooftop tent, and drive the new open-top 4x4."
 }

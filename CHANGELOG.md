@@ -1,5 +1,11 @@
 # Change log
 
+## Version 1.7 (2026-12-24)
+
+- Paint your vehicle. Pick up the spray gun on the garage workbench and choose from 15 colors for the body and the details.
+- A rooftop tent you can fit instead of the roof rack. Open it anywhere, climb the ladder and sleep. No pitching, no sleeping bags.
+- A new vehicle: the open-top 4x4. It's tiny and light and climbs better than anything else, but it can't carry much.
+
 ## Version 1.6 (2026-12-24)
 
 - Characters! You have a camper now. Choose their build, hair, hat, jacket and more in the pause menu, under Your camper.
