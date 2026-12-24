@@ -1,5 +1,12 @@
 # Change log
 
+## Version 1.8 (2026-12-24)
+
+- A dog that comes along. Pet it by its bed in the garage, pick its coat and name, and it rides in the front seat, follows you and fetches sticks.
+- Fishing. Buy a rod, cast from the bank of the lake, hook one of six kinds and eat it for dinner.
+- Stargazing. Shooting stars, three more star pictures, and a telescope for the Moon, planets and galaxies. What you find goes in your field guide.
+- Five more meals: bacon, quesadillas, corn on the cob, chili, and mac and cheese.
+
 ## Version 1.7 (2026-12-24)
 
 - Paint your vehicle. Pick up the spray gun on the garage workbench and choose from 15 colors for the body and the details.

@@ -1,9 +1,9 @@
 {
- "version": "1.7",
- "build": 8,
+ "version": "1.8",
+ "build": 9,
  "base": 1,
- "file": "update_8.pck",
- "size": 6932872,
- "sha256": "d676e67a9334d336dc034931daf3357789a6e20727cf215e497bfbdbcb28f3bb",
- "news": "Rig building: paint your vehicle, sleep in a rooftop tent, and drive the new open-top 4x4."
+ "file": "update_9.pck",
+ "size": 8176496,
+ "sha256": "19868d0be2bab513a98a79c6a4297fd46d8721fe18ad93232fc4864a1cfba531",
+ "news": "A dog, fishing, a telescope and more meals"
 }
