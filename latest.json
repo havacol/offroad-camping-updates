@@ -1,0 +1,9 @@
+{
+ "version": "1.1",
+ "build": 2,
+ "base": 1,
+ "file": "none.pck",
+ "size": 0,
+ "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+ "news": "The game can now update itself."
+}
