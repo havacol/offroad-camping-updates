@@ -1,9 +1,9 @@
 {
- "version": "3.2",
- "build": 14,
+ "version": "3.3",
+ "build": 15,
  "base": 1,
- "file": "update_14.pck",
- "size": 42079700,
- "sha256": "d73d1d59d635fc2249dc8cb425967f1fc8f4330aec93d2b52edb50fb6160b08f",
- "news": "Group photo bonus, honest photo prices, lockers explained, V for the camera, and Q drops things."
+ "file": "update_15.pck",
+ "size": 42082244,
+ "sha256": "3ac06a74b612274e75c3335af49f15ca435c6c90e0212de90f7118788f193fa8",
+ "news": "Your vehicle and tent are marked on the compass."
 }

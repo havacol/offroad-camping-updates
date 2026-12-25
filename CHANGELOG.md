@@ -1,5 +1,9 @@
 # Change log
 
+## Version 3.3 (2026-12-25)
+
+- Your vehicle and your tent are marked on the compass, with how far away they are.
+
 ## Version 3.2 (2026-12-25)
 
 - More animals in one picture is worth more: 25% extra for each one after the first, up to double.
