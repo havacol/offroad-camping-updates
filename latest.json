@@ -1,9 +1,9 @@
 {
- "version": "2.0",
- "build": 11,
+ "version": "3.0",
+ "build": 12,
  "base": 1,
- "file": "update_11.pck",
- "size": 41747656,
- "sha256": "69680d76305a17e27298e3cf668f0a01af97686b2912894ad3dc5cf2ffed78e2",
- "news": "Two new regions: red rock desert and snowy mountains, with ten trails, twelve places and ten animals"
+ "file": "update_12.pck",
+ "size": 41817668,
+ "sha256": "f3114a02ecdde1dd893ba206a4c6072674086e4f0a6a4e6bb5f942ca26e0399a",
+ "news": "Play with a friend: each on your own Mac, sharing trails, camps, weather and animals"
 }

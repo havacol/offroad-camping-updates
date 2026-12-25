@@ -1,5 +1,13 @@
 # Change log
 
+## Version 3.0 (2026-12-24)
+
+- Play with a friend! You each use your own Mac. Press Esc, choose Play with a friend, and one of you lets the other in.
+- On the same Wi-Fi your friend's game shows up by itself. If your router allows it, a code lets in a friend who is somewhere else.
+- See each other's camper, dog and vehicle, on the map and compass too. Ride along in the passenger seat.
+- Use everything at each other's camp: light the fire, cook, sit down, stargaze and sleep. The night passes once you're both in bed.
+- You share the time, the weather and the animals. You each keep your own money, photos and gear.
+
 ## Version 2.0 (2026-12-24)
 
 - Two new regions, and a map four times the size. Drive east to red rock desert or north to snowy mountains, on ten new trails that join the old ones.
