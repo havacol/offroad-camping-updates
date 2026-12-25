@@ -1,9 +1,9 @@
 {
- "version": "1.9",
- "build": 10,
+ "version": "2.0",
+ "build": 11,
  "base": 1,
- "file": "update_10.pck",
- "size": 8570824,
- "sha256": "6fc7974a34b7b15582dfbd3bbe42076b417631d98de15372391db79493d75c5a",
- "news": "Four seasons, snow, storms and a frozen lake"
+ "file": "update_11.pck",
+ "size": 41747656,
+ "sha256": "69680d76305a17e27298e3cf668f0a01af97686b2912894ad3dc5cf2ffed78e2",
+ "news": "Two new regions: red rock desert and snowy mountains, with ten trails, twelve places and ten animals"
 }

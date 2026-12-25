@@ -1,5 +1,13 @@
 # Change log
 
+## Version 2.0 (2026-12-24)
+
+- Two new regions, and a map four times the size. Drive east to red rock desert or north to snowy mountains, on ten new trails that join the old ones.
+- Twelve new places, including a ghost town, a dinosaur dig, a natural stone arch, hot springs, an ice cave and a mountain lodge with a fire going.
+- Ten new animals. Jackrabbits, tortoises, kit foxes, hawks and bighorn sheep live in the desert. Hares, marmots, wolves, lynx and grizzlies live in the mountains.
+- The desert is hot by day and cold at night. The mountains get colder the higher you climb, and rain can turn to snow.
+- Sand, red rock and deep snow each drive differently. There is fuel at Red Rock Station and Timberline Lodge.
+
 ## Version 1.9 (2026-12-24)
 
 - Four seasons, three days each. The aspens turn in fall, snow covers everything in winter, and it all grows back in spring. The calendar in the garage skips to the next season.
