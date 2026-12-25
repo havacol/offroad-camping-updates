@@ -1,9 +1,9 @@
 {
- "version": "3.1",
- "build": 13,
+ "version": "3.2",
+ "build": 14,
  "base": 1,
- "file": "update_13.pck",
- "size": 42070144,
- "sha256": "5fb173606f5a71e86ef8c3303ca16d09a1c6992903dd0b1da8f769a18dbb8376",
- "news": "Hunting: a bow or a rifle, tracks to follow, venison and rabbit to cook, and hides to sell."
+ "file": "update_14.pck",
+ "size": 42079700,
+ "sha256": "d73d1d59d635fc2249dc8cb425967f1fc8f4330aec93d2b52edb50fb6160b08f",
+ "news": "Group photo bonus, honest photo prices, lockers explained, V for the camera, and Q drops things."
 }

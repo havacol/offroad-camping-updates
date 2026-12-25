@@ -1,5 +1,13 @@
 # Change log
 
+## Version 3.2 (2026-12-25)
+
+- More animals in one picture is worth more: 25% extra for each one after the first, up to double.
+- The price on a photo is now what it will really sell for, and it says why when that's less, such as a second photo of the same animal.
+- Lockers and low range say what they do when you switch them on, and the game suggests lockers when your wheels spin.
+- The camera switch moved to V, so C only crouches. On a controller, X crouches.
+- Away from the garage and your vehicle, Q drops what you're holding on the ground. Pick it up again whenever you like. Anything left out there comes home when you do.
+
 ## Version 3.1 (2026-12-25)
 
 - Hunting! Buy a bow, or a rifle once you've found four animals, and take it along. Press E to aim, and Space or click to shoot.
