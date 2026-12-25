@@ -1,9 +1,9 @@
 {
- "version": "1.8",
- "build": 9,
+ "version": "1.9",
+ "build": 10,
  "base": 1,
- "file": "update_9.pck",
- "size": 8176496,
- "sha256": "19868d0be2bab513a98a79c6a4297fd46d8721fe18ad93232fc4864a1cfba531",
- "news": "A dog, fishing, a telescope and more meals"
+ "file": "update_10.pck",
+ "size": 8570824,
+ "sha256": "6fc7974a34b7b15582dfbd3bbe42076b417631d98de15372391db79493d75c5a",
+ "news": "Four seasons, snow, storms and a frozen lake"
 }

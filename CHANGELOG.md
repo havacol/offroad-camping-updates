@@ -1,5 +1,13 @@
 # Change log
 
+## Version 1.9 (2026-12-24)
+
+- Four seasons, three days each. The aspens turn in fall, snow covers everything in winter, and it all grows back in spring. The calendar in the garage skips to the next season.
+- New weather: snow, fog and thunderstorms.
+- The lake freezes in winter. Drive on it, camp on it, or drill a hole and fish.
+- Snow and ice are slippery. New winter tires hold on to both.
+- Bears and beavers sleep through winter. Your first photo of an animal in a new season sells for more.
+
 ## Version 1.8 (2026-12-24)
 
 - A dog that comes along. Pet it by its bed in the garage, pick its coat and name, and it rides in the front seat, follows you and fetches sticks.
