@@ -1,9 +1,9 @@
 {
- "version": "3.0",
- "build": 12,
+ "version": "3.1",
+ "build": 13,
  "base": 1,
- "file": "update_12.pck",
- "size": 41817668,
- "sha256": "f3114a02ecdde1dd893ba206a4c6072674086e4f0a6a4e6bb5f942ca26e0399a",
- "news": "Play with a friend: each on your own Mac, sharing trails, camps, weather and animals"
+ "file": "update_13.pck",
+ "size": 42070144,
+ "sha256": "5fb173606f5a71e86ef8c3303ca16d09a1c6992903dd0b1da8f769a18dbb8376",
+ "news": "Hunting: a bow or a rifle, tracks to follow, venison and rabbit to cook, and hides to sell."
 }

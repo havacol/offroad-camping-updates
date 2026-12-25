@@ -1,5 +1,14 @@
 # Change log
 
+## Version 3.1 (2026-12-25)
+
+- Hunting! Buy a bow, or a rifle once you've found four animals, and take it along. Press E to aim, and Space or click to shoot.
+- Hunt rabbits and hares all year, and deer, elk and moose except in spring. One big animal a day. Every other animal is protected.
+- A shot behind the shoulder is a clean one. Otherwise it runs, and you follow its tracks. The compass marks it too.
+- Bring a cooler or food box for the meat, cook venison and rabbit at camp, and sell the hides at the garage.
+- A bow is quiet. A rifle reaches far, but the bang scares every animal around.
+- The field guide has a hunting page with the rules and what you've taken. You can hunt with a friend too.
+
 ## Version 3.0 (2026-12-24)
 
 - Play with a friend! You each use your own Mac. Press Esc, choose Play with a friend, and one of you lets the other in.
