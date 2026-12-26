@@ -1,5 +1,10 @@
 # Change log
 
+## Version 3.4 (2026-12-25)
+
+- Play with a friend in another home, on any internet connection. Open your game, send them the six letter code, and they type it in.
+- If your internet drops for a moment, your game opens again by itself with the same code.
+
 ## Version 3.3 (2026-12-25)
 
 - Your vehicle and your tent are marked on the compass, with how far away they are.

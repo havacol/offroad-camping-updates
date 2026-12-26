@@ -1,9 +1,9 @@
 {
- "version": "3.3",
- "build": 15,
+ "version": "3.4",
+ "build": 16,
  "base": 1,
- "file": "update_15.pck",
- "size": 42082244,
- "sha256": "3ac06a74b612274e75c3335af49f15ca435c6c90e0212de90f7118788f193fa8",
- "news": "Your vehicle and tent are marked on the compass."
+ "file": "update_16.pck",
+ "size": 42088480,
+ "sha256": "0d7b4cd766ce638c0a6331eb21a2fe05e1970e7f1252d91b80e22923170dbef1",
+ "news": "Play with a friend in another home, with a six letter code."
 }
