@@ -1,5 +1,14 @@
 # Change log
 
+## Version 3.5 (2026-12-27)
+
+- The whole outdoors looks better. Trails have pebbles, wheel ruts and a strip of grass down the middle, and cliffs look like real rock.
+- Rain darkens the ground and leaves puddles in the ruts.
+- The meadows are thicker, the grass moves in gusts of wind, and wildflowers grow in spring and summer.
+- Lakes mirror the hills and trees on the shore.
+- New clouds, haze and sunlight between the trees in the morning and evening, and richer colors.
+- If it runs slower than you like, choose Low under Settings, Graphics. That turns off the haze, the glow and the lake's mirror.
+
 ## Version 3.4 (2026-12-25)
 
 - Play with a friend in another home, on any internet connection. Open your game, send them the six letter code, and they type it in.

@@ -1,9 +1,9 @@
 {
- "version": "3.4",
- "build": 16,
+ "version": "3.5",
+ "build": 17,
  "base": 1,
- "file": "update_16.pck",
- "size": 42088480,
- "sha256": "0d7b4cd766ce638c0a6331eb21a2fe05e1970e7f1252d91b80e22923170dbef1",
- "news": "Play with a friend in another home, with a six letter code."
+ "file": "update_17.pck",
+ "size": 59345756,
+ "sha256": "612b5ebe577b103a12c88e588302ab29e58e93f9e4dc0982a3c7de7db27c9bf3",
+ "news": "Pebbled trails with wheel ruts, thicker meadows with flowers, lakes that mirror the shore, and sunlight in the haze."
 }
